@@ -1,41 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# Shay.kz
 
-First, run the development server:
+**The social platform built for KIMEP University students.**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+[shay.kz](https://shay.kz)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+</div>
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## About
 
-## Learn More
+Shay is a closed social network created exclusively for the students of **KIMEP University** in Almaty, Kazakhstan.
 
-To learn more about Next.js, take a look at the following resources:
+It's the place where KIMEPites share campus life, find their groupmates, talk about events, ask questions, post anonymously, and connect with everyone walking the same hallways — without the noise of the rest of the internet.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Built by KIMEP students, for KIMEP students.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## What you can do on Shay
 
-## Deploy on Vercel
+- **Feed** — see what's happening on campus right now
+- **Spill** — drop anonymous thoughts and confessions
+- **Messages** — DM your groupmates and friends
+- **Groups** — join your major, your club, your dorm
+- **Events** — keep up with parties, lectures, deadlines
+- **Profiles** — your KIMEP identity, your way
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Status
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Shay is in active development. Features ship fast and things break sometimes — that's part of building together.
 
+If you're a KIMEP student and want to help, reach out.
 
+---
 
+## License
 
-trigger deploy
+**Copyright (c) 2026 Shay.kz — All Rights Reserved.**
+
+This repository and its contents (source code, design, assets, copy, branding, schemas, and any derivative materials) are the **proprietary** property of the Shay.kz team.
+
+You **may not**:
+
+- Copy, clone, fork, or reuse any part of this codebase
+- Use the source code, design, or assets for your own project — commercial or personal
+- Redistribute, republish, sublicense, or sell any portion of this work
+- Use the **Shay**, **Shay.kz**, or related branding in any way
+- Train AI/ML models on this code or content
+
+This code is published here for **viewing purposes only**. No license — express or implied — is granted to use it.
+
+For permissions, partnerships, or licensing inquiries, contact the maintainer directly.
+
+See [LICENSE](./LICENSE) for the full terms.
